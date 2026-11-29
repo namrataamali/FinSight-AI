@@ -126,7 +126,9 @@ flowchart LR
 
 Processing includes date standardization, amount parsing, currency validation, missing-value analysis, category normalization, duplicate and identifier conflict handling, financial eligibility validation, synthetic expansion and feature engineering.
 
-Dataset attribution is retained here. Confirm the source's stated CC0 1.0 license and redistribution permissions before public release.
+**Dataset License:** CC0 1.0 Universal (Public Domain).
+
+The original BudgetWise dataset is synthetic and publicly available under the CC0 license, permitting use, modification and redistribution. Attribution to the original creator is retained as good professional practice.
 
 ## Machine learning
 
