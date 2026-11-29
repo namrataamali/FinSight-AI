@@ -1,0 +1,42 @@
+# Python environment and cache
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Frontend dependencies and build
+node_modules/
+dist/
+
+# Development backups
+*.bak
+*.backup
+*.tmp
+
+# Archived development files
+/archive/
+/anaconda_projects/
+
+# Temporary frontend modification scripts
+/frontend/**/*.py
+/frontend/api_schema.json
+
+# Original artwork replaced by optimized WebP
+/frontend/src/assets/financial-residence.png
+/frontend/src/assets/spending-planner.png
+/frontend/src/assets/transaction-review.png
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs and editor files
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,752 @@
+
+/* ================================================
+   FINSIGHT AI — SPENDING DNA
+   ================================================ */
+
+.spending-dna-page {
+  --dna-surface: rgba(15, 23, 42, 0.72);
+  --dna-border: rgba(148, 163, 184, 0.15);
+  --dna-muted: #94a3b8;
+}
+
+
+/* 01 — Spending identity */
+
+.dna-identity-panel {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  overflow: hidden;
+  padding: 38px;
+  margin-bottom: 26px;
+  border: 1px solid
+    color-mix(in srgb, var(--dna-accent) 30%, transparent);
+  border-radius: 26px;
+  background:
+    radial-gradient(
+      ellipse at 10% 50%,
+      color-mix(in srgb, var(--dna-accent) 12%, transparent),
+      transparent 65%
+    ),
+    rgba(15, 23, 42, 0.8);
+}
+
+.dna-identity-icon {
+  position: relative;
+  flex-shrink: 0;
+  width: 145px;
+  height: 145px;
+  display: grid;
+  place-items: center;
+  color: var(--dna-accent);
+  border: 1px solid
+    color-mix(in srgb, var(--dna-accent) 40%, transparent);
+  border-radius: 50%;
+  background:
+    color-mix(in srgb, var(--dna-accent) 7%, transparent);
+  box-shadow:
+    0 0 45px
+    color-mix(in srgb, var(--dna-accent) 12%, transparent);
+}
+
+.dna-identity-icon::before {
+  content: "";
+  position: absolute;
+  inset: -10px;
+  border: 1px dashed
+    color-mix(in srgb, var(--dna-accent) 30%, transparent);
+  border-radius: 50%;
+  animation: dna-rotate 35s linear infinite;
+}
+
+.dna-identity-icon svg {
+  filter: drop-shadow(0 0 12px var(--dna-accent));
+}
+
+.dna-identity-content {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+}
+
+.dna-identity-content .section-kicker {
+  color: var(--dna-accent);
+}
+
+.dna-identity-content h2 {
+  font-family: var(--heading-font);
+  font-size: clamp(27px, 3.3vw, 48px);
+  line-height: 1.15;
+  letter-spacing: -1.5px;
+  color: var(--dna-accent);
+  margin: 12px 0;
+}
+
+.dna-identity-content p {
+  max-width: 650px;
+  color: #cbd5e1;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.dna-identity-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 20px;
+}
+
+.dna-identity-tags span {
+  padding: 7px 12px;
+  border-radius: 8px;
+  border: 1px solid
+    color-mix(in srgb, var(--dna-accent) 22%, transparent);
+  background:
+    color-mix(in srgb, var(--dna-accent) 6%, transparent);
+  color: var(--dna-accent);
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.dna-identity-decoration {
+  position: absolute;
+  right: 30px;
+  top: 30px;
+  color: var(--dna-accent);
+  opacity: 0.1;
+  pointer-events: none;
+}
+
+
+/* 02 — Behavioral metrics */
+
+.spending-dna-page .financial-metrics-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin-bottom: 26px;
+}
+
+.spending-dna-page .financial-metric-card {
+  min-width: 0;
+}
+
+.spending-dna-page .financial-metric-card h2 {
+  font-size: clamp(23px, 2.2vw, 34px);
+  overflow-wrap: anywhere;
+}
+
+
+/* 03 — Analysis panels */
+
+.dna-analysis-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 24px;
+  margin-bottom: 26px;
+}
+
+.dna-fingerprint-panel,
+.dna-distribution-panel,
+.dna-cluster-panel,
+.dna-transparency-panel {
+  min-width: 0;
+  padding: 28px;
+  border: 1px solid var(--dna-border);
+  border-radius: 24px;
+  background: var(--dna-surface);
+}
+
+.dna-panel-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.dna-panel-heading h2 {
+  margin-top: 8px;
+  font-family: var(--heading-font);
+  font-size: 23px;
+  font-weight: 600;
+  letter-spacing: -0.6px;
+}
+
+.dna-panel-heading > svg {
+  flex-shrink: 0;
+  color: #a78bfa;
+}
+
+.dna-muted {
+  font-size: 13px;
+  color: var(--dna-muted);
+  line-height: 1.8;
+}
+
+
+/* 04 — Financial fingerprint */
+
+.dna-fingerprint-visual {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(
+      circle at center,
+      rgba(94, 234, 212, 0.035),
+      transparent 70%
+    );
+}
+
+.dna-fingerprint-visual svg {
+  display: block;
+  width: 100%;
+  max-width: 540px;
+  height: auto;
+  overflow: visible;
+}
+
+.dna-fingerprint-visual svg g[role="button"]:focus-visible {
+  outline: 2px solid #5eead4;
+  outline-offset: 4px;
+}
+
+.dna-selected-category {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 20px;
+  border-radius: 15px;
+  border: 1px solid
+    color-mix(in srgb, var(--dna-accent) 25%, transparent);
+  background:
+    color-mix(in srgb, var(--dna-accent) 5%, transparent);
+}
+
+.dna-selected-category span {
+  font-size: 10px;
+  letter-spacing: 1.4px;
+  color: #94a3b8;
+}
+
+.dna-selected-category h3 {
+  color: var(--dna-accent);
+  font-size: 21px;
+  margin-top: 5px;
+}
+
+.dna-selected-category strong {
+  display: block;
+  font-family: var(--heading-font);
+  color: var(--dna-accent);
+  font-size: 24px;
+}
+
+.dna-selected-category p {
+  color: #94a3b8;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+.dna-category-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.dna-category-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 12px;
+  border: 1px solid var(--dna-border);
+  border-radius: 9px;
+  background: rgba(255, 255, 255, 0.025);
+  color: #cbd5e1;
+  font-family: inherit;
+  font-size: 12px;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    border-color 0.2s,
+    transform 0.2s;
+}
+
+.dna-category-button:hover,
+.dna-category-button.active {
+  border-color: var(--dna-accent);
+  background:
+    color-mix(in srgb, var(--dna-accent) 10%, transparent);
+  color: var(--dna-accent);
+}
+
+.dna-category-button:hover {
+  transform: translateY(-2px);
+}
+
+.dna-category-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--dna-accent);
+  box-shadow: 0 0 8px var(--dna-accent);
+}
+
+
+/* 05 — Spending composition */
+
+.dna-spending-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  margin-top: 30px;
+}
+
+.dna-spending-item {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.dna-spending-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+}
+
+.dna-spending-label span {
+  color: #cbd5e1;
+  overflow-wrap: anywhere;
+}
+
+.dna-spending-label strong {
+  color: #f1f5f9;
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+.dna-bar-track {
+  height: 9px;
+  overflow: hidden;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.dna-bar-track > div {
+  height: 100%;
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+.dna-spending-item small {
+  color: #94a3b8;
+  font-size: 11px;
+  text-align: right;
+}
+
+
+/* 06 — Cluster comparison */
+
+.dna-cluster-panel {
+  margin-bottom: 26px;
+}
+
+.dna-cluster-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin: 25px 0;
+}
+
+.dna-cluster-card {
+  position: relative;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 24px;
+  border: 1px solid var(--dna-border);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.025);
+  transition:
+    transform 0.25s,
+    border-color 0.25s;
+}
+
+.dna-cluster-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--dna-accent);
+}
+
+.dna-cluster-card.selected {
+  border-color:
+    color-mix(in srgb, var(--dna-accent) 50%, transparent);
+  background:
+    radial-gradient(
+      ellipse at top left,
+      color-mix(in srgb, var(--dna-accent) 12%, transparent),
+      transparent 90%
+    );
+  box-shadow:
+    0 0 30px
+    color-mix(in srgb, var(--dna-accent) 6%, transparent);
+}
+
+.dna-cluster-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  width: 100%;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.dna-cluster-top > span {
+  color: #94a3b8;
+  font-size: 10px;
+  letter-spacing: 1.2px;
+}
+
+.dna-cluster-top .dna-match-label {
+  color: var(--dna-accent);
+  background:
+    color-mix(in srgb, var(--dna-accent) 12%, transparent);
+  border-radius: 6px;
+  padding: 5px 8px;
+  font-size: 9px;
+}
+
+.dna-cluster-card > svg {
+  color: var(--dna-accent);
+}
+
+.dna-cluster-card h3 {
+  min-height: 48px;
+  font-size: 19px;
+  font-family: var(--heading-font);
+  color: #e2e8f0;
+  line-height: 1.4;
+}
+
+.dna-cluster-card > strong {
+  font-family: var(--heading-font);
+  font-size: 32px;
+  font-weight: 600;
+  color: var(--dna-accent);
+}
+
+.dna-cluster-card small {
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+
+/* 07 — Model transparency */
+
+.dna-transparency-panel {
+  margin-bottom: 26px;
+}
+
+.dna-model-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.dna-model-grid > div {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+  padding: 18px;
+  border: 1px solid var(--dna-border);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.025);
+}
+
+.dna-model-grid span {
+  font-size: 11px;
+  color: #94a3b8;
+  line-height: 1.5;
+}
+
+.dna-model-grid strong {
+  font-family: var(--heading-font);
+  font-size: 22px;
+  color: #e2e8f0;
+  overflow-wrap: anywhere;
+}
+
+.dna-validation-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.dna-validation-list > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 15px 18px;
+  border: 1px solid var(--dna-border);
+  border-radius: 10px;
+}
+
+.dna-validation-list span {
+  color: #cbd5e1;
+  font-size: 12px;
+  text-transform: capitalize;
+}
+
+.dna-validation-list strong {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+
+/* 08 — Responsible interpretation */
+
+.dna-limitations {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 23px;
+  border: 1px solid rgba(96, 165, 250, 0.18);
+  border-radius: 15px;
+  background: rgba(96, 165, 250, 0.04);
+}
+
+.dna-limitations > svg {
+  flex-shrink: 0;
+  color: #93c5fd;
+}
+
+.dna-limitations h3 {
+  color: #dbeafe;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.dna-limitations p,
+.dna-limitations li {
+  color: #94a3b8;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.dna-limitations ul {
+  padding-left: 20px;
+  margin: 12px 0;
+}
+
+.dna-limitations li {
+  margin: 4px 0;
+}
+
+
+/* 09 — Animations */
+
+.dna-spinner {
+  color: #5eead4;
+  animation: dna-rotate 1.2s linear infinite;
+}
+
+@keyframes dna-rotate {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+/* 10 — Responsive layout */
+
+@media (max-width: 1200px) {
+
+  .spending-dna-page .financial-metrics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .dna-analysis-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dna-model-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+
+  .dna-identity-panel {
+    padding: 28px;
+    gap: 25px;
+  }
+
+  .dna-identity-icon {
+    width: 110px;
+    height: 110px;
+  }
+
+  .dna-identity-icon svg {
+    width: 65px;
+    height: 65px;
+  }
+
+  .dna-cluster-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dna-cluster-card h3 {
+    min-height: auto;
+  }
+
+  .dna-model-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .dna-validation-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+
+  .dna-identity-panel {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 24px;
+  }
+
+  .dna-identity-content h2 {
+    letter-spacing: -0.8px;
+  }
+
+  .dna-identity-decoration {
+    right: 15px;
+    top: 15px;
+  }
+
+  .dna-fingerprint-panel,
+  .dna-distribution-panel,
+  .dna-cluster-panel,
+  .dna-transparency-panel {
+    padding: 19px;
+    border-radius: 18px;
+  }
+
+  .dna-panel-heading h2 {
+    font-size: 19px;
+  }
+
+  .dna-model-grid > div {
+    padding: 13px;
+  }
+
+  .dna-model-grid strong {
+    font-size: 18px;
+  }
+
+  .dna-limitations {
+    padding: 16px;
+  }
+
+  .dna-selected-category {
+    padding: 15px;
+  }
+}
+
+@media (max-width: 380px) {
+
+  .spending-dna-page .financial-metrics-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dna-model-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .dna-identity-icon::before {
+    animation: none;
+  }
+
+  .dna-category-button,
+  .dna-cluster-card {
+    transition: none;
+  }
+}
+
+/* FinSight premium spending insights */
+.spending-dna-page {--dna-surface:#191d23;--dna-border:#c9aa7826;--dna-muted:#a4a8b0;color:#f2eee5;}
+.spending-dna-page .universe-header {margin-bottom:24px;}
+.spending-dna-page .universe-heading h1 {font-family:Georgia,serif;font-weight:400;}
+.dna-scope-note {display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 0 20px;color:#a4a8b0;font-size:13px;flex-wrap:wrap;}
+.dna-scope-note span,.dna-scope-note button {display:flex;align-items:center;gap:8px;}
+.dna-scope-note button {background:#191d23;color:#d8bf94;border:1px solid #c9aa7840;border-radius:8px;padding:8px 14px;cursor:pointer;}
+.spending-dna-page .dna-identity-panel {background:linear-gradient(120deg,#252c29,#191d23);border:1px solid #c9aa7840;border-radius:18px;}
+.dna-identity-icon::before {animation:none;border-style:solid;}
+.dna-identity-icon svg {filter:none;}
+.dna-identity-content h2,.dna-panel-heading h2 {font-family:Georgia,serif;font-weight:400;color:#d8bf94;letter-spacing:0;}
+.dna-identity-tags span {font-size:12px;letter-spacing:0;}
+.dna-panel-heading > svg {color:#c9aa78;}
+.dna-fingerprint-panel,.dna-distribution-panel,.dna-cluster-panel,.dna-transparency-panel {background:#191d23;border-radius:18px;}
+.dna-sculpture {display:grid;justify-items:center;padding:12px 0 22px;background:radial-gradient(ellipse at center,#34302755,transparent 70%);}
+.dna-sculpture svg {width:min(100%,350px);height:auto;}
+.dna-sculpture span {font-size:12px;color:#a4a8b0;}
+.dna-category-dot {box-shadow:none;}
+.spending-dna-page .financial-metric-card {background:color-mix(in srgb,var(--metric-color) 7%,#191d23);border:1px solid color-mix(in srgb,var(--metric-color) 22%,transparent);border-radius:14px;}
+.dna-cluster-card.selected {box-shadow:none;}
+.dna-transparency-panel summary {cursor:pointer;color:#d8bf94;font:20px Georgia,serif;}
+.dna-transparency-panel[open] summary {margin-bottom:24px;}
+.dna-visible-note {display:flex;gap:12px;align-items:flex-start;padding:18px;margin-bottom:20px;border-left:3px solid #82c8b3;background:#182622;border-radius:10px;color:#a9d8c8;font-size:14px;line-height:1.7;}
+.dna-visible-note svg {flex-shrink:0;}
+.dna-visible-note p {margin:0;}
+.dna-selected-category span {font-size:12px;letter-spacing:0;}
+.dna-analysis-grid {grid-template-columns:minmax(0,1fr) minmax(0,1fr);}
+@media(max-width:900px){.dna-analysis-grid{grid-template-columns:1fr;}}
+
+/* Compact spending scope */
+.spending-dna-page .dna-compact-scope {margin:0 0 18px;}
+.dna-compact-scope > summary {display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;cursor:pointer;list-style:none;padding:10px 0;color:#e8e3da;}
+.dna-compact-scope > summary::-webkit-details-marker {display:none;}
+.dna-compact-values {display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:14px;}
+.dna-compact-values svg {color:#c9aa78;}
+.dna-compact-values svg:nth-of-type(2) {margin-left:8px;}
+.dna-compact-change {display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border:1px solid #c9aa7840;border-radius:8px;color:#d8bf94;background:#191d23;font-size:13px;}
+.dna-compact-scope[open] .dna-compact-change span {transform:rotate(180deg);}
+.dna-compact-content {padding-top:12px;}
+
+/* Spending insights mosaic v3 */
+.dna-mosaic-v3,.dna-friendly,.dna-method{background:#191d23;border:1px solid #ffffff12;border-radius:20px;padding:clamp(18px,3vw,32px);margin-bottom:24px;min-width:0}
+.dna-mosaic-v3 h2,.dna-friendly h2,.dna-method h2{font:normal 27px Georgia,serif;color:#e3c69a;margin:0 0 12px}
+.dna-mosaic-v3 p,.dna-friendly p,.dna-method p{color:#c1c7d0;line-height:1.6;font-size:14px;margin:0 0 16px}
+.dna-mosaic-grid,.dna-friendly-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.dna-tile,.dna-friendly-grid article{min-width:0;text-align:left;display:flex;flex-direction:column;align-items:flex-start;gap:9px;padding:20px;border-radius:15px;border:1px solid color-mix(in srgb,var(--tile) 38%,transparent);background:linear-gradient(135deg,color-mix(in srgb,var(--tile) 23%,#191d23),#191d23);color:#f2eee5;font:inherit;overflow-wrap:anywhere}
+.dna-tile{cursor:pointer}.dna-tile[aria-pressed=true]{outline:2px solid var(--tile);outline-offset:2px}.dna-tile svg,.dna-friendly-grid svg{color:var(--tile)}.dna-tile strong,.dna-friendly-grid strong{font-size:clamp(18px,2.3vw,30px);color:var(--tile)}.dna-tile small{color:#c1c7d0}.dna-tile-lead{grid-column:1/-1;padding:26px}.dna-tile-track{height:6px;background:#ffffff15;width:100%;border-radius:9px;overflow:hidden}.dna-tile-track i{display:block;height:100%;background:var(--tile)}
+.dna-mosaic-detail{display:flex;gap:12px;align-items:flex-start;background:#222a2c;border-radius:12px;padding:18px;margin-top:18px}.dna-mosaic-detail svg{flex-shrink:0;color:#82c8b3}.dna-mosaic-detail p,.dna-friendly-grid p{margin:0}.dna-friendly-grid h3{font-size:17px;margin:0;color:#f2eee5}.dna-journey{display:flex;justify-content:space-around;align-items:center;gap:12px;flex-wrap:wrap;margin:24px 0;color:#d8bf94}.dna-journey span{display:flex;align-items:center;gap:8px}.dna-method .dna-transparency-panel{padding:18px;margin:0;background:#14181c}.dna-method .dna-transparency-panel summary{font:500 15px inherit;color:#d8bf94}.dna-method .dna-limitations{background:transparent;border:0;padding:12px 0}.dna-method .dna-model-grid{grid-template-columns:repeat(auto-fit,minmax(135px,1fr))}
+@media(max-width:700px){.dna-mosaic-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.dna-friendly-grid{grid-template-columns:1fr}.dna-tile{padding:14px}.dna-journey{justify-content:flex-start}}
+
+/* Model performance polish */
+.spending-dna-page .dna-method .dna-transparency-panel{padding:24px;box-sizing:border-box;min-width:0;max-width:100%;overflow:hidden;border:1px solid #ffffff16;border-radius:18px}.dna-report{min-width:0}.dna-report-top,.dna-evaluation{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.dna-report article{padding:20px;border-radius:14px;background:color-mix(in srgb,var(--tone) 11%,#191d23);border:1px solid color-mix(in srgb,var(--tone) 24%,transparent);min-width:0}.dna-report-top article{display:flex;flex-direction:column;gap:9px}.dna-report strong{font-size:clamp(18px,2vw,29px);color:var(--tone);overflow-wrap:anywhere}.dna-report small,.dna-report p,.dna-split-label{color:#a4a8b0;font-size:13px;line-height:1.6}.dna-report h3{margin:26px 0 14px;color:#e8dcc7;font-size:17px}.dna-split-label{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.dna-split{display:flex;height:22px;gap:4px;border-radius:8px;overflow:hidden;margin:10px 0}.dna-split i:first-child{background:#347d68}.dna-split i:last-child{background:#597da7}.dna-evaluation{grid-template-columns:repeat(2,minmax(0,1fr))}.dna-evaluation svg{display:block;width:100%;max-width:240px;margin:12px auto}.dna-evaluation h4{margin:0;color:var(--tone)}.dna-evaluation p{margin:0}.spending-dna-page .dna-validation-list{grid-template-columns:1fr;gap:8px}.spending-dna-page .dna-validation-list>div{background:#1c2425;border-color:#82c8b322}.spending-dna-page .dna-transparency-panel summary{cursor:pointer;color:#d8bf94;font-size:16px;padding:8px 0}@media(max-width:700px){.dna-report-top,.dna-evaluation{grid-template-columns:1fr}.spending-dna-page .dna-method .dna-transparency-panel{padding:15px}}
+
+/* Spending orbit */
+.solar-panel{grid-column:1/-1;background:radial-gradient(ellipse at center,#252b35 0%,#15191e 68%);overflow:hidden;color:#f2eee5;padding:clamp(16px,3vw,32px)}
+.solar-panel h2{font-family:Georgia,serif;color:#d8bf94;font-weight:400;margin:0 0 10px}.solar-panel p{color:#a4a8b0;line-height:1.6}.solar-map{display:block;width:100%;max-width:900px;height:auto;margin:0 auto;overflow:visible}.solar-planet{cursor:pointer}.solar-planet:focus-visible{outline:2px solid #d8bf94}.solar-caption{text-align:center;font-size:12px}.solar-buttons{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:20px 0}.solar-buttons button{font:inherit;font-size:13px;padding:10px 14px;border-radius:20px;border:1px solid #ffffff20;background:#ffffff05;color:var(--planet);cursor:pointer}.solar-buttons button[aria-pressed=true]{border-color:var(--planet);background:color-mix(in srgb,var(--planet) 15%,#191d23)}.solar-insight{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:20px;border-radius:14px;border-left:3px solid var(--planet);background:color-mix(in srgb,var(--planet) 10%,#191d23)}.solar-insight h3,.solar-insight strong{color:var(--planet);margin:0}.solar-insight strong{font-size:25px}.solar-insight p{margin:6px 0 0;font-size:14px}@media(max-width:600px){.solar-map{min-height:220px}.solar-buttons button{font-size:12px;padding:8px}.solar-insight strong{font-size:21px}}

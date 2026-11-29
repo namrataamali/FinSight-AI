@@ -1,0 +1,231 @@
+.fs-selector {
+  display: grid;
+  grid-template-columns: 250px minmax(0, 1fr);
+  align-items: center;
+  gap: 32px;
+  padding: 24px 28px;
+  margin-bottom: 28px;
+  background: linear-gradient(120deg, #191d23, #111418);
+  border: 1px solid #c9aa7826;
+  border-radius: 16px;
+  position: relative;
+  z-index: 5;
+}
+
+.fs-selector-profile {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.fs-selector-avatar {
+  width: 64px;
+  height: 64px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: #d8bf94;
+  background: radial-gradient(circle at 30% 20%, #39352e, #191d23);
+  border: 1px solid #c9aa7866;
+  box-shadow: inset 0 0 0 5px #0b0d1040;
+}
+
+.fs-selector-profile-content {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+}
+
+.fs-selector-label {
+  display: block;
+  color: #a4a8b0;
+  font-size: 12px;
+  margin-bottom: 7px;
+}
+
+.fs-profile-trigger {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  border: none;
+  background: transparent;
+  color: #f2eee5;
+  font-size: 20px;
+  padding: 0;
+  cursor: pointer;
+}
+
+.fs-profile-trigger span {
+  color: #c9aa78;
+}
+
+.fs-profile-menu {
+  position: absolute;
+  top: calc(100% + 16px);
+  left: 0;
+  width: 240px;
+  padding: 12px;
+  border: 1px solid #c9aa7840;
+  background: #191d23;
+  border-radius: 12px;
+  box-shadow: 0 16px 40px #00000070;
+  z-index: 20;
+}
+
+.fs-profile-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px;
+  color: #c9aa78;
+  background: #0b0d10;
+  border-radius: 8px;
+}
+
+.fs-profile-search input {
+  width: 100%;
+  min-width: 0;
+  background: transparent;
+  border: none;
+  color: #f2eee5;
+  outline: none;
+}
+
+.fs-profile-list {
+  max-height: 240px;
+  overflow-y: auto;
+  margin-top: 10px;
+}
+
+.fs-profile-list button {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 12px;
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  color: #f2eee5;
+  cursor: pointer;
+}
+
+.fs-profile-list button:hover,
+.fs-profile-list button.active {
+  background: #c9aa7818;
+  color: #d8bf94;
+}
+
+.fs-selector-timeline {
+  border-left: 1px solid #ffffff15;
+  padding-left: 32px;
+  min-width: 0;
+}
+
+.fs-timeline-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.fs-timeline-heading span {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #d8bf94;
+  font-size: 14px;
+}
+
+.fs-timeline-heading select {
+  padding: 7px 14px;
+  border: 1px solid #c9aa7838;
+  background: #191d23;
+  color: #f2eee5;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.fs-month-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 7px;
+}
+
+.fs-month-grid button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 12px 3px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: #ffffff05;
+  color: #f2eee5;
+  cursor: pointer;
+  font-size: 13px;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.fs-month-grid button i {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #c9aa78;
+}
+
+.fs-month-grid button:hover:not(:disabled) {
+  border-color: #c9aa78;
+}
+
+.fs-month-grid button.active {
+  background: linear-gradient(135deg, #e1c99f, #b39563);
+  color: #0b0d10;
+  font-weight: 600;
+}
+
+.fs-month-grid button.active i {
+  background: #0b0d10;
+}
+
+.fs-month-grid button:disabled {
+  opacity: 0.25;
+  cursor: not-allowed;
+}
+
+.fs-month-grid button:disabled i {
+  visibility: hidden;
+}
+
+.fs-selector button:focus-visible,
+.fs-selector input:focus-visible,
+.fs-selector select:focus-visible {
+  outline: 2px solid #c9aa78;
+  outline-offset: 3px;
+}
+
+@media (max-width: 1000px) {
+  .fs-selector {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .fs-selector-timeline {
+    border-left: none;
+    border-top: 1px solid #ffffff15;
+    padding: 20px 0 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .fs-selector {
+    padding: 18px;
+  }
+
+  .fs-month-grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+}

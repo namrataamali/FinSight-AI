@@ -1,0 +1,2372 @@
+
+/* =====================================================
+   FINSIGHT AI — INTELLIGENCE RESIDENCE
+   Cinematic Architectural Financial Experience
+===================================================== */
+
+
+/* 01 — DESIGN SYSTEM */
+
+.fc-experience {
+  --fc-bg: #090a10;
+  --fc-panel: #12131c;
+  --fc-gold: #ddbb83;
+  --fc-gold-light: #f5dfb7;
+  --fc-mint: #8ed5b9;
+  --fc-purple: #b1a0d8;
+  --fc-text: #f1eee9;
+  --fc-muted: #9696a5;
+  --fc-border: rgba(221, 187, 131, 0.14);
+  --fc-glass: rgba(255, 255, 255, 0.035);
+
+  width: 100%;
+  max-width: 1920px;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 25px 2.5% 30px;
+
+  color: var(--fc-text);
+
+  background:
+    radial-gradient(
+      ellipse at 42% 5%,
+      rgba(111, 79, 155, 0.13),
+      transparent 40%
+    ),
+    radial-gradient(
+      ellipse at 95% 55%,
+      rgba(183, 142, 76, 0.06),
+      transparent 40%
+    ),
+    #090a10;
+
+  font-family: "DM Sans", Arial, sans-serif;
+}
+
+.fc-experience *,
+.fc-experience *::before,
+.fc-experience *::after {
+  box-sizing: border-box;
+}
+
+.fc-experience button,
+.fc-experience input,
+.fc-experience select {
+  font: inherit;
+}
+
+.fc-experience button {
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
+}
+
+.fc-experience button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.fc-experience button:focus-visible,
+.fc-experience input:focus-visible,
+.fc-experience select:focus-visible,
+.fc-experience summary:focus-visible {
+  outline: 2px solid var(--fc-gold);
+  outline-offset: 3px;
+}
+
+.fc-experience h1,
+.fc-experience h2,
+.fc-experience h3,
+.fc-experience p {
+  margin: 0;
+}
+
+.fc-experience svg {
+  flex-shrink: 0;
+}
+
+.fc-experience strong {
+  font-variant-numeric: tabular-nums;
+}
+
+
+/* 02 — TOP NAVIGATION */
+
+.fc-experience .fc-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+
+  padding: 5px 0 24px;
+  border-bottom: 1px solid var(--fc-border);
+}
+
+.fc-experience .fc-brand-group {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.fc-experience .fc-back-button,
+.fc-experience .fc-reset-button {
+  display: grid;
+  place-items: center;
+
+  width: 38px;
+  height: 38px;
+
+  border: 1px solid var(--fc-border);
+  border-radius: 11px;
+
+  background: var(--fc-glass);
+  color: var(--fc-gold);
+}
+
+.fc-experience .fc-back-button:hover,
+.fc-experience .fc-reset-button:hover {
+  border-color: var(--fc-gold);
+  background: rgba(221, 187, 131, 0.10);
+}
+
+.fc-experience .fc-brand-mark {
+  display: grid;
+  place-items: center;
+
+  width: 43px;
+  height: 43px;
+
+  border: 1px solid rgba(221, 187, 131, 0.35);
+  border-radius: 13px;
+
+  background:
+    linear-gradient(
+      145deg,
+      #433a30,
+      #1d1c24
+    );
+
+  color: var(--fc-gold-light);
+
+  box-shadow:
+    inset 0 1px rgba(255, 255, 255, 0.10),
+    0 0 25px rgba(221, 187, 131, 0.08);
+}
+
+.fc-experience .fc-brand-name {
+  font-size: 23px;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.fc-experience .fc-brand-name span {
+  color: var(--fc-gold);
+}
+
+.fc-experience .fc-brand-caption {
+  margin-top: 4px;
+  font-size: 8px;
+  letter-spacing: 1.8px;
+  color: var(--fc-muted);
+}
+
+.fc-experience .fc-system-status {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+
+  padding: 10px 15px;
+
+  border: 1px solid var(--fc-border);
+  border-radius: 30px;
+
+  background: rgba(255, 255, 255, 0.025);
+  color: var(--fc-muted);
+
+  font-size: 11px;
+}
+
+.fc-experience .fc-status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--fc-gold);
+}
+
+.fc-experience .fc-status-dot.fc-online {
+  background: var(--fc-mint);
+  box-shadow: 0 0 12px var(--fc-mint);
+}
+
+
+/* 03 — EDITORIAL PAGE HEADING */
+
+.fc-experience .fc-page-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 25px;
+
+  padding: 35px 0 30px;
+}
+
+.fc-experience .fc-eyebrow,
+.fc-experience .fc-section-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  color: var(--fc-gold);
+
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 1.8px;
+  line-height: 1.6;
+}
+
+.fc-experience .fc-page-heading h1 {
+  margin: 13px 0 12px;
+
+  font-family: Georgia, serif;
+  font-size: clamp(28px, 3.1vw, 49px);
+  font-weight: 400;
+  letter-spacing: -1.8px;
+  line-height: 1.2;
+}
+
+.fc-experience .fc-page-heading h1 em {
+  color: var(--fc-gold);
+  font-weight: 400;
+}
+
+.fc-experience .fc-page-heading p {
+  color: var(--fc-muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.fc-experience .fc-scope-controls {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.fc-experience .fc-scope-controls label {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+
+  min-width: 140px;
+
+  color: var(--fc-muted);
+  font-size: 10px;
+}
+
+.fc-experience .fc-scope-controls select {
+  min-height: 43px;
+  width: 100%;
+
+  padding: 10px 12px;
+
+  border: 1px solid var(--fc-border);
+  border-radius: 9px;
+
+  background: #171720;
+  color: var(--fc-text);
+
+  font-size: 12px;
+  color-scheme: dark;
+}
+
+
+/* 04 — MAIN WORKSPACE */
+
+.fc-experience .fc-workspace {
+  display: grid;
+
+  grid-template-columns:
+    190px
+    minmax(0, 1fr)
+    minmax(300px, 350px);
+
+  align-items: start;
+  gap: 17px;
+}
+
+.fc-experience .fc-central,
+.fc-experience .fc-right-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+  min-width: 0;
+}
+
+.fc-experience .fc-sidebar,
+.fc-experience .fc-residence-panel,
+.fc-experience .fc-distribution-panel,
+.fc-experience .fc-monthly-panel,
+.fc-experience .fc-chat-panel,
+.fc-experience .fc-explorer-panel {
+  min-width: 0;
+
+  border: 1px solid var(--fc-border);
+  border-radius: 17px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.045),
+      rgba(255, 255, 255, 0.012)
+    ),
+    #101119;
+
+  box-shadow:
+    0 15px 35px rgba(0, 0, 0, 0.18),
+    inset 0 1px rgba(255, 255, 255, 0.025);
+}
+
+
+/* 05 — INTELLIGENCE SIDEBAR */
+
+.fc-experience .fc-sidebar {
+  padding: 19px 11px;
+}
+
+.fc-experience .fc-sidebar-title {
+  margin: 0 8px 17px;
+
+  color: var(--fc-muted);
+
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 1.4px;
+}
+
+.fc-experience .fc-sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.fc-experience .fc-module-button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  width: 100%;
+  min-height: 49px;
+
+  padding: 10px 9px;
+
+  border: 1px solid transparent;
+  border-radius: 9px;
+
+  background: transparent;
+  color: #c6c3cd;
+
+  text-align: left;
+  font-size: 11px;
+}
+
+.fc-experience .fc-module-button span {
+  flex: 1;
+  line-height: 1.5;
+}
+
+.fc-experience .fc-module-button svg:first-child {
+  color: var(--fc-gold);
+}
+
+.fc-experience .fc-module-button svg:last-child {
+  color: #686674;
+}
+
+.fc-experience .fc-module-button:not(:disabled):hover {
+  border-color: var(--fc-border);
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(221, 187, 131, 0.10),
+      transparent
+    );
+
+  color: var(--fc-gold-light);
+  transform: translateX(2px);
+}
+
+.fc-experience .fc-sidebar-divider {
+  height: 1px;
+  margin: 23px 5px;
+  background: var(--fc-border);
+}
+
+
+/* 06 — LOCAL AI TOGGLE */
+
+.fc-experience .fc-ai-toggle {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 5px 7px;
+
+  cursor: pointer;
+}
+
+.fc-experience .fc-ai-toggle input {
+  position: absolute;
+  width: 35px;
+  height: 22px;
+  opacity: 0;
+}
+
+.fc-experience .fc-toggle-track {
+  position: relative;
+
+  flex-shrink: 0;
+
+  width: 35px;
+  height: 20px;
+
+  border: 1px solid #ffffff10;
+  border-radius: 30px;
+
+  background: #34343f;
+  transition: background 0.2s ease;
+}
+
+.fc-experience .fc-toggle-track::after {
+  content: "";
+
+  position: absolute;
+  top: 3px;
+  left: 3px;
+
+  width: 12px;
+  height: 12px;
+
+  border-radius: 50%;
+  background: #e5e0d8;
+
+  transition: transform 0.2s ease;
+}
+
+.fc-experience .fc-ai-toggle input:checked
+  + .fc-toggle-track {
+  background: #427961;
+}
+
+.fc-experience .fc-ai-toggle input:checked
+  + .fc-toggle-track::after {
+  transform: translateX(15px);
+}
+
+.fc-experience .fc-ai-toggle input:focus-visible
+  + .fc-toggle-track {
+  outline: 2px solid var(--fc-gold);
+  outline-offset: 4px;
+}
+
+.fc-experience .fc-ai-toggle strong,
+.fc-experience .fc-ai-toggle small {
+  display: block;
+}
+
+.fc-experience .fc-ai-toggle strong {
+  font-size: 11px;
+}
+
+.fc-experience .fc-ai-toggle small {
+  margin-top: 5px;
+  color: var(--fc-muted);
+  font-size: 9px;
+  line-height: 1.5;
+}
+
+.fc-experience .fc-privacy {
+  margin: 25px 3px 0;
+  padding: 16px 12px;
+
+  border: 1px solid rgba(142, 213, 185, 0.12);
+  border-radius: 11px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(142, 213, 185, 0.06),
+      transparent
+    );
+}
+
+.fc-experience .fc-privacy svg {
+  margin-bottom: 10px;
+  color: var(--fc-mint);
+}
+
+.fc-experience .fc-privacy strong {
+  display: block;
+  color: #c2e2d4;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.fc-experience .fc-privacy p {
+  margin-top: 8px;
+  color: var(--fc-muted);
+  font-size: 10px;
+  line-height: 1.8;
+}
+
+
+/* 07 — PANEL HEADINGS */
+
+.fc-experience .fc-panel-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+
+  padding: 19px 20px;
+}
+
+.fc-experience .fc-panel-heading h2 {
+  margin-top: 7px;
+
+  font-family: Georgia, serif;
+  font-size: 23px;
+  font-weight: 400;
+  letter-spacing: -0.4px;
+}
+
+.fc-experience .fc-panel-heading > svg {
+  color: var(--fc-gold);
+}
+
+.fc-experience .fc-period-tag {
+  padding: 8px 11px;
+
+  border: 1px solid var(--fc-border);
+  border-radius: 7px;
+
+  color: var(--fc-gold);
+  background: rgba(221, 187, 131, 0.05);
+
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+
+/* 08 — REALISTIC ARCHITECTURAL RESIDENCE */
+
+.fc-experience .fc-residence-panel {
+  overflow: hidden;
+}
+
+.fc-experience .fc-residence-scene {
+  position: relative;
+  isolation: isolate;
+
+  aspect-ratio: 3 / 2;
+
+  margin: 0 12px;
+
+  border: 1px solid rgba(221, 187, 131, 0.16);
+  border-radius: 12px;
+
+  overflow: hidden;
+  background: #14151d;
+}
+
+.fc-experience .fc-residence-image {
+  position: absolute;
+  inset: 0;
+
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+  object-position: center;
+
+  filter:
+    brightness(0.91)
+    saturate(0.87);
+}
+
+.fc-experience .fc-scene-overlay {
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(8, 9, 15, 0.65),
+      transparent 22%,
+      transparent 70%,
+      rgba(8, 9, 15, 0.8)
+    ),
+    radial-gradient(
+      ellipse at center,
+      transparent 50%,
+      rgba(8, 9, 15, 0.22)
+    );
+
+  pointer-events: none;
+}
+
+.fc-experience .fc-scene-label {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+
+  display: flex;
+  align-items: center;
+  gap: 7px;
+
+  color: #f3e5cf;
+
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 1.4px;
+
+  text-shadow: 0 2px 10px #000;
+}
+
+.fc-experience .fc-scene-dot {
+  width: 6px;
+  height: 6px;
+
+  border-radius: 50%;
+  background: var(--fc-gold);
+
+  box-shadow: 0 0 9px var(--fc-gold);
+}
+
+.fc-experience .fc-scene-footer {
+  position: absolute;
+  bottom: 13px;
+  left: 10px;
+  right: 10px;
+
+  color: #d8d1c5;
+  text-align: center;
+
+  font-size: 9px;
+  letter-spacing: 0.3px;
+
+  pointer-events: none;
+}
+
+
+/* 09 — FLOATING FINANCIAL HOTSPOTS */
+
+.fc-experience .fc-hotspot {
+  position: absolute;
+
+  left: var(--hotspot-x);
+  top: var(--hotspot-y);
+
+  z-index: 2;
+
+  display: flex;
+  align-items: center;
+  gap: 7px;
+
+  min-width: 105px;
+
+  padding: 9px 10px;
+
+  border: 1px solid rgba(221, 187, 131, 0.48);
+  border-radius: 9px;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(43, 39, 35, 0.94),
+      rgba(19, 20, 29, 0.96)
+    );
+
+  color: var(--fc-text);
+  text-align: left;
+
+  transform: translate(-50%, -50%);
+
+  box-shadow:
+    0 7px 22px rgba(0, 0, 0, 0.55),
+    inset 0 1px rgba(255, 255, 255, 0.12),
+    0 0 15px rgba(221, 187, 131, 0.08);
+}
+
+.fc-experience .fc-hotspot::after {
+  content: "";
+
+  position: absolute;
+  top: 100%;
+  left: 50%;
+
+  width: 1px;
+  height: 15px;
+
+  background:
+    linear-gradient(
+      var(--fc-gold),
+      rgba(221, 187, 131, 0.10)
+    );
+
+  pointer-events: none;
+}
+
+.fc-experience .fc-hotspot::before {
+  content: "";
+
+  position: absolute;
+  top: calc(100% + 12px);
+  left: calc(50% - 2px);
+
+  width: 5px;
+  height: 5px;
+
+  border-radius: 50%;
+  background: var(--fc-gold);
+
+  box-shadow: 0 0 10px var(--fc-gold);
+}
+
+.fc-experience .fc-hotspot:not(:disabled):hover,
+.fc-experience .fc-hotspot.fc-hotspot-active {
+  z-index: 5;
+
+  border-color: var(--fc-gold-light);
+
+  background:
+    linear-gradient(
+      135deg,
+      #544431,
+      #25242c
+    );
+
+  transform:
+    translate(-50%, -50%)
+    scale(1.07);
+
+  box-shadow:
+    0 12px 30px rgba(0, 0, 0, 0.5),
+    0 0 22px rgba(221, 187, 131, 0.28);
+}
+
+.fc-experience .fc-hotspot-icon {
+  display: grid;
+  place-items: center;
+
+  width: 25px;
+  height: 25px;
+
+  border: 1px solid rgba(221, 187, 131, 0.2);
+  border-radius: 6px;
+
+  background: rgba(221, 187, 131, 0.08);
+  color: var(--fc-gold-light);
+}
+
+.fc-experience .fc-hotspot-text {
+  min-width: 0;
+}
+
+.fc-experience .fc-hotspot-text small {
+  display: block;
+  margin-bottom: 4px;
+
+  color: #c3b7a5;
+  font-size: 8px;
+  line-height: 1.2;
+}
+
+.fc-experience .fc-hotspot-text strong {
+  display: block;
+
+  color: #fff1d7;
+
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.fc-experience .fc-hotspot-arrow {
+  align-self: flex-start;
+  color: var(--fc-gold);
+  opacity: 0.7;
+}
+
+.fc-experience .fc-residence-caption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+
+  padding: 15px 19px;
+
+  color: var(--fc-muted);
+  font-size: 9px;
+}
+
+.fc-experience .fc-residence-caption span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.fc-experience .fc-residence-caption svg {
+  color: var(--fc-mint);
+}
+
+.fc-experience .fc-category-focus {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+
+  margin: 0 15px 15px;
+  padding: 15px;
+
+  border: 1px solid var(--fc-border);
+  border-radius: 10px;
+
+  background: rgba(221, 187, 131, 0.05);
+}
+
+.fc-experience .fc-category-focus small {
+  color: var(--fc-muted);
+  font-size: 8px;
+  letter-spacing: 1.4px;
+}
+
+.fc-experience .fc-category-focus h3 {
+  margin-top: 6px;
+  font-size: 15px;
+}
+
+.fc-experience .fc-category-focus > strong {
+  color: var(--fc-gold);
+  font-size: 20px;
+}
+
+
+/* 10 — SPENDING DISTRIBUTION */
+
+.fc-experience .fc-distribution-content {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 0.9fr)
+    minmax(0, 1.1fr);
+
+  align-items: center;
+  gap: 16px;
+
+  padding: 5px 20px 22px;
+}
+
+.fc-experience .fc-donut-wrapper {
+  position: relative;
+  min-width: 0;
+}
+
+.fc-experience .fc-donut-center {
+  position: absolute;
+  inset: 0;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  pointer-events: none;
+}
+
+.fc-experience .fc-donut-center small {
+  color: var(--fc-muted);
+  font-size: 7px;
+  letter-spacing: 0.8px;
+}
+
+.fc-experience .fc-donut-center strong {
+  color: var(--fc-text);
+  font-size: clamp(12px, 1.4vw, 20px);
+}
+
+.fc-experience .fc-category-list {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.fc-experience .fc-category-row {
+  min-width: 0;
+}
+
+.fc-experience .fc-category-row-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+
+  margin-bottom: 7px;
+
+  font-size: 10px;
+}
+
+.fc-experience .fc-category-row-top span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+
+  color: #c8c6ce;
+}
+
+.fc-experience .fc-category-row-top i {
+  display: block;
+  flex-shrink: 0;
+
+  width: 7px;
+  height: 7px;
+
+  border-radius: 50%;
+}
+
+.fc-experience .fc-category-row-top strong {
+  color: #f1eee9;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.fc-experience .fc-category-progress {
+  height: 3px;
+  overflow: hidden;
+
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.fc-experience .fc-category-progress > div {
+  height: 100%;
+  border-radius: 10px;
+}
+
+.fc-experience .fc-category-row > small {
+  display: block;
+  margin-top: 5px;
+
+  color: var(--fc-muted);
+  font-size: 8px;
+}
+
+.fc-experience .fc-empty-state {
+  padding: 35px 20px;
+  text-align: center;
+  color: var(--fc-muted);
+  font-size: 12px;
+}
+
+
+/* 11 — MONTHLY FINANCIAL OVERVIEW */
+
+.fc-experience .fc-monthly-panel {
+  padding: 19px;
+}
+
+.fc-experience .fc-monthly-panel h2 {
+  margin: 8px 0 19px;
+
+  font-family: Georgia, serif;
+  font-size: 25px;
+  font-weight: 400;
+}
+
+.fc-experience .fc-financial-metric {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  padding: 12px 0;
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.fc-experience .fc-financial-metric span {
+  color: var(--fc-muted);
+  font-size: 10px;
+}
+
+.fc-experience .fc-financial-metric strong {
+  color: var(--fc-text);
+  font-size: 23px;
+  font-weight: 500;
+  letter-spacing: -0.7px;
+  overflow-wrap: anywhere;
+}
+
+.fc-experience .fc-positive strong {
+  color: var(--fc-mint);
+}
+
+.fc-experience .fc-gold strong {
+  color: var(--fc-gold);
+}
+
+.fc-experience .fc-negative strong {
+  color: #e4a19b;
+}
+
+.fc-experience .fc-data-note {
+  margin-top: 15px;
+
+  color: var(--fc-muted);
+  font-size: 9px;
+  line-height: 1.8;
+}
+
+
+/* 12 — AI CONVERSATION PANEL */
+
+.fc-experience .fc-chat-panel {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.fc-experience .fc-chat-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+
+  padding: 16px;
+
+  border-bottom: 1px solid var(--fc-border);
+}
+
+.fc-experience .fc-chat-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.fc-experience .fc-assistant-avatar {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+
+  width: 37px;
+  height: 37px;
+
+  border: 1px solid rgba(177, 160, 216, 0.25);
+  border-radius: 11px;
+
+  background:
+    linear-gradient(
+      145deg,
+      #3c324f,
+      #242032
+    );
+
+  color: #cfc0ef;
+}
+
+.fc-experience .fc-chat-brand h2 {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.fc-experience .fc-chat-brand small {
+  display: block;
+  margin-top: 5px;
+
+  color: var(--fc-muted);
+  font-size: 9px;
+  line-height: 1.5;
+}
+
+.fc-experience .fc-reset-button {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+}
+
+.fc-experience .fc-chat-messages {
+  min-height: 330px;
+  max-height: 650px;
+
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  padding: 14px;
+
+  scrollbar-width: thin;
+  scrollbar-color: #4c4658 transparent;
+}
+
+
+/* 13 — COPILOT WELCOME */
+
+.fc-experience .fc-chat-welcome {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  padding: 22px 0 10px;
+
+  text-align: center;
+}
+
+.fc-experience .fc-intelligence-orb {
+  position: relative;
+
+  display: grid;
+  place-items: center;
+
+  width: 70px;
+  height: 70px;
+
+  margin-bottom: 23px;
+
+  border: 1px solid rgba(221, 187, 131, 0.30);
+  border-radius: 50%;
+
+  background:
+    radial-gradient(
+      circle at 32% 25%,
+      #8c7caa,
+      #493a62 35%,
+      #252032 65%,
+      #13121d
+    );
+
+  color: #f4e2bf;
+
+  box-shadow:
+    0 0 30px rgba(177, 160, 216, 0.17),
+    inset 0 0 20px rgba(255, 255, 255, 0.07);
+}
+
+.fc-experience .fc-intelligence-orb::before {
+  content: "";
+
+  position: absolute;
+  inset: -7px;
+
+  border: 1px solid rgba(221, 187, 131, 0.20);
+  border-radius: 50%;
+}
+
+.fc-experience .fc-chat-welcome .fc-section-label {
+  font-size: 8px;
+  letter-spacing: 1.1px;
+}
+
+.fc-experience .fc-chat-welcome h3 {
+  margin: 13px 0 11px;
+
+  font-family: Georgia, serif;
+  font-size: 23px;
+  font-weight: 400;
+  line-height: 1.3;
+}
+
+.fc-experience .fc-chat-welcome p {
+  color: var(--fc-muted);
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.fc-experience .fc-starter-questions {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+
+  width: 100%;
+  margin-top: 20px;
+}
+
+.fc-experience .fc-starter-questions button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+
+  padding: 11px;
+
+  border: 1px solid var(--fc-border);
+  border-radius: 8px;
+
+  background: rgba(221, 187, 131, 0.035);
+  color: #d7cdbd;
+
+  text-align: left;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.fc-experience .fc-starter-questions button:hover:not(:disabled) {
+  border-color: var(--fc-gold);
+  background: rgba(221, 187, 131, 0.08);
+}
+
+
+/* 14 — CONVERSATION MESSAGES */
+
+.fc-experience .fc-message {
+  display: flex;
+  min-width: 0;
+
+  margin-bottom: 16px;
+
+  animation: fc-residence-message 0.25s ease-out;
+}
+
+@keyframes fc-residence-message {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fc-experience .fc-message-user {
+  justify-content: flex-end;
+}
+
+.fc-experience .fc-user-bubble {
+  max-width: 94%;
+
+  padding: 12px 14px;
+
+  border: 1px solid rgba(177, 160, 216, 0.18);
+  border-radius: 13px 13px 3px 13px;
+
+  background: #30283f;
+  color: #e5ddf3;
+
+  font-size: 12px;
+  line-height: 1.7;
+
+  overflow-wrap: anywhere;
+}
+
+.fc-experience .fc-assistant-response {
+  width: 100%;
+  min-width: 0;
+
+  padding: 13px;
+
+  border: 1px solid var(--fc-border);
+  border-radius: 3px 13px 13px 13px;
+
+  background: rgba(255, 255, 255, 0.025);
+}
+
+.fc-experience .fc-assistant-identity {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+
+  margin-bottom: 14px;
+}
+
+.fc-experience .fc-assistant-identity strong,
+.fc-experience .fc-assistant-identity small {
+  display: block;
+}
+
+.fc-experience .fc-assistant-identity strong {
+  font-size: 11px;
+}
+
+.fc-experience .fc-assistant-identity small {
+  margin-top: 5px;
+
+  color: var(--fc-muted);
+  font-size: 9px;
+  line-height: 1.5;
+}
+
+.fc-experience .fc-answer {
+  color: #e4e0e6;
+
+  font-size: 12px;
+  line-height: 1.9;
+
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.fc-experience .fc-grounded-insight {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+
+  margin-top: 15px;
+  padding: 12px;
+
+  border-left: 2px solid var(--fc-gold);
+  border-radius: 0 8px 8px 0;
+
+  background: rgba(221, 187, 131, 0.055);
+}
+
+.fc-experience .fc-grounded-insight svg {
+  color: var(--fc-gold);
+}
+
+.fc-experience .fc-grounded-insight strong {
+  color: var(--fc-gold);
+  font-size: 10px;
+}
+
+.fc-experience .fc-grounded-insight p {
+  margin-top: 6px;
+
+  color: #d3c8b8;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+
+/* 15 — RESPONSE VISUALIZATIONS */
+
+.fc-experience .fc-response-visualization {
+  min-width: 0;
+
+  margin-top: 16px;
+  padding: 12px 8px;
+
+  border: 1px solid var(--fc-border);
+  border-radius: 10px;
+
+  background: #101119;
+}
+
+.fc-experience .fc-response-visualization .fc-section-label {
+  font-size: 9px;
+  letter-spacing: 0.5px;
+}
+
+.fc-experience .fc-response-metrics {
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(95px, 1fr));
+
+  gap: 8px;
+  margin-top: 13px;
+}
+
+.fc-experience .fc-response-metric {
+  min-width: 0;
+
+  padding: 11px 9px;
+
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 8px;
+
+  background: rgba(255, 255, 255, 0.035);
+}
+
+.fc-experience .fc-response-metric span {
+  display: block;
+
+  color: var(--fc-muted);
+  font-size: 9px;
+  line-height: 1.5;
+}
+
+.fc-experience .fc-response-metric strong {
+  display: block;
+
+  margin-top: 8px;
+
+  color: var(--fc-gold-light);
+  font-size: 14px;
+  font-weight: 600;
+
+  overflow-wrap: anywhere;
+}
+
+.fc-experience .fc-response-chart {
+  width: 100%;
+  min-width: 0;
+  margin-top: 15px;
+}
+
+.fc-experience .fc-chart-caption {
+  margin: 0 4px 12px;
+
+  color: var(--fc-muted);
+  font-size: 9px;
+  line-height: 1.6;
+}
+
+.fc-experience .recharts-tooltip-wrapper {
+  z-index: 8;
+}
+
+.fc-experience .recharts-default-tooltip {
+  font-size: 10px;
+}
+
+.fc-experience .recharts-tooltip-label {
+  color: var(--fc-text);
+}
+
+.fc-experience .fc-review-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  margin-top: 14px;
+}
+
+.fc-experience .fc-review-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+
+  padding: 10px;
+
+  border: 1px solid var(--fc-border);
+  border-radius: 8px;
+
+  background: var(--fc-glass);
+}
+
+.fc-experience .fc-review-item strong {
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.fc-experience .fc-review-item small {
+  display: block;
+  margin-top: 5px;
+
+  color: var(--fc-muted);
+  font-size: 9px;
+}
+
+
+/* 16 — EVIDENCE AND DATA TRANSPARENCY */
+
+.fc-experience .fc-context-note {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  margin-top: 12px;
+  padding: 10px;
+
+  border-radius: 7px;
+
+  background: rgba(142, 213, 185, 0.055);
+  color: var(--fc-mint);
+
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.fc-experience .fc-warning {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+
+  margin: 10px 0;
+  padding: 12px;
+
+  border: 1px solid rgba(228, 161, 155, 0.16);
+  border-radius: 9px;
+
+  background: rgba(228, 161, 155, 0.06);
+  color: #e5b8af;
+
+  font-size: 11px;
+  line-height: 1.7;
+
+  overflow-wrap: anywhere;
+}
+
+.fc-experience .fc-warning button {
+  margin-top: 10px;
+  padding: 7px 10px;
+
+  border: 1px solid var(--fc-border);
+  border-radius: 6px;
+
+  background: transparent;
+  color: var(--fc-gold);
+
+  font-size: 10px;
+}
+
+.fc-experience .fc-response-warnings {
+  margin-top: 15px;
+  padding: 12px;
+
+  border: 1px solid rgba(221, 187, 131, 0.12);
+  border-radius: 8px;
+
+  background: rgba(221, 187, 131, 0.035);
+}
+
+.fc-experience .fc-response-warnings > strong {
+  color: var(--fc-gold);
+  font-size: 10px;
+}
+
+.fc-experience .fc-response-warnings p {
+  margin-top: 9px;
+
+  color: #bcb2a5;
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+.fc-experience .fc-evidence {
+  margin-top: 15px;
+  padding-top: 12px;
+
+  border-top: 1px solid var(--fc-border);
+}
+
+.fc-experience .fc-evidence summary {
+  cursor: pointer;
+
+  color: var(--fc-muted);
+  font-size: 10px;
+}
+
+.fc-experience .fc-evidence-content {
+  padding-top: 12px;
+
+  color: var(--fc-muted);
+  font-size: 10px;
+  line-height: 1.8;
+
+  overflow-wrap: anywhere;
+}
+
+.fc-experience .fc-evidence-content p {
+  margin-bottom: 8px;
+}
+
+.fc-experience .fc-validation-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+
+  padding: 8px 0;
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.fc-experience .fc-validation-row strong {
+  color: var(--fc-text);
+  font-size: 10px;
+}
+
+
+/* 17 — PROCESSING INDICATOR */
+
+.fc-experience .fc-thinking {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 13px;
+
+  border: 1px solid rgba(177, 160, 216, 0.13);
+  border-radius: 10px;
+
+  background: rgba(177, 160, 216, 0.05);
+  color: var(--fc-purple);
+
+  font-size: 10px;
+}
+
+.fc-experience .fc-thinking-dots {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.fc-experience .fc-thinking-dots span {
+  width: 5px;
+  height: 5px;
+
+  border-radius: 50%;
+  background: var(--fc-purple);
+
+  animation: fc-residence-thinking 1.2s infinite;
+}
+
+.fc-experience .fc-thinking-dots span:nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.fc-experience .fc-thinking-dots span:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+@keyframes fc-residence-thinking {
+  0%, 80%, 100% {
+    opacity: 0.3;
+    transform: translateY(0);
+  }
+
+  40% {
+    opacity: 1;
+    transform: translateY(-4px);
+  }
+}
+
+
+/* 18 — CONTEXTUAL FOLLOW-UPS */
+
+.fc-experience .fc-followups {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+
+  padding: 13px;
+
+  border-top: 1px solid var(--fc-border);
+}
+
+.fc-experience .fc-followups > small {
+  width: 100%;
+  margin-bottom: 3px;
+
+  color: var(--fc-muted);
+  font-size: 8px;
+  letter-spacing: 1.1px;
+}
+
+.fc-experience .fc-followups button {
+  padding: 8px 10px;
+
+  border: 1px solid var(--fc-border);
+  border-radius: 16px;
+
+  background: rgba(221, 187, 131, 0.035);
+  color: var(--fc-gold);
+
+  text-align: left;
+  font-size: 9px;
+  line-height: 1.6;
+}
+
+.fc-experience .fc-followups button:hover:not(:disabled) {
+  border-color: var(--fc-gold);
+  background: rgba(221, 187, 131, 0.10);
+}
+
+
+/* 19 — MESSAGE COMPOSER */
+
+.fc-experience .fc-composer {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+
+  margin: 10px 13px;
+  padding: 6px;
+
+  border: 1px solid rgba(221, 187, 131, 0.25);
+  border-radius: 11px;
+
+  background: #0e0f17;
+}
+
+.fc-experience .fc-composer:focus-within {
+  border-color: var(--fc-gold);
+
+  box-shadow:
+    0 0 15px rgba(221, 187, 131, 0.06);
+}
+
+.fc-experience .fc-composer input {
+  flex: 1;
+  min-width: 0;
+
+  padding: 10px 7px;
+
+  border: 0;
+  outline: none;
+
+  background: transparent;
+  color: var(--fc-text);
+
+  font-size: 11px;
+}
+
+.fc-experience .fc-composer input::placeholder {
+  color: #797986;
+}
+
+.fc-experience .fc-composer button {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+
+  width: 36px;
+  height: 36px;
+
+  border: 0;
+  border-radius: 8px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #f1d7aa,
+      #bb925a
+    );
+
+  color: #272016;
+}
+
+.fc-experience .fc-composer button:hover:not(:disabled) {
+  box-shadow:
+    0 0 15px rgba(221, 187, 131, 0.3);
+}
+
+.fc-experience .fc-chat-disclaimer {
+  padding: 0 15px 15px;
+
+  color: var(--fc-muted);
+
+  text-align: center;
+  font-size: 8px;
+  line-height: 1.7;
+}
+
+
+/* 20 — INTELLIGENCE EXPLORER */
+
+.fc-experience .fc-explorer-panel {
+  margin-top: 18px;
+}
+
+.fc-experience .fc-quick-actions {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  gap: 10px;
+
+  padding: 0 20px 20px;
+}
+
+.fc-experience .fc-quick-actions button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+
+  min-height: 54px;
+
+  padding: 13px;
+
+  border: 1px solid var(--fc-border);
+  border-radius: 10px;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(221, 187, 131, 0.045),
+      rgba(255, 255, 255, 0.015)
+    );
+
+  color: #d8d4d0;
+
+  text-align: left;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.fc-experience .fc-quick-actions svg {
+  color: var(--fc-gold);
+}
+
+.fc-experience .fc-quick-actions button:hover:not(:disabled) {
+  border-color: var(--fc-gold);
+  transform: translateY(-2px);
+
+  background: rgba(221, 187, 131, 0.08);
+}
+
+.fc-experience .fc-question-library {
+  margin: 0 20px 20px;
+  padding-top: 15px;
+
+  border-top: 1px solid var(--fc-border);
+}
+
+.fc-experience .fc-question-library summary {
+  cursor: pointer;
+
+  color: var(--fc-gold);
+  font-size: 11px;
+}
+
+.fc-experience .fc-question-groups {
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(220px, 1fr));
+
+  gap: 13px;
+  margin-top: 18px;
+}
+
+.fc-experience .fc-question-group {
+  min-width: 0;
+
+  padding: 15px;
+
+  border: 1px solid var(--fc-border);
+  border-radius: 10px;
+
+  background: var(--fc-glass);
+}
+
+.fc-experience .fc-question-group h3 {
+  color: var(--fc-gold-light);
+  font-size: 13px;
+}
+
+.fc-experience .fc-question-group p {
+  margin: 8px 0 13px;
+
+  color: var(--fc-muted);
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+.fc-experience .fc-question-group button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+
+  width: 100%;
+  padding: 10px 0;
+
+  border: 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+
+  background: transparent;
+  color: #c9c6d0;
+
+  text-align: left;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.fc-experience .fc-question-group button:hover:not(:disabled) {
+  color: var(--fc-gold);
+}
+
+
+/* 21 — FOOTER */
+
+.fc-experience .fc-footer {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+
+  margin-top: 24px;
+  padding-top: 18px;
+
+  border-top: 1px solid var(--fc-border);
+
+  color: var(--fc-muted);
+  font-size: 9px;
+  line-height: 1.6;
+}
+
+
+/* 22 — LARGE DESKTOP */
+
+@media (min-width: 1600px) {
+
+  .fc-experience .fc-workspace {
+    grid-template-columns:
+      220px
+      minmax(0, 1fr)
+      380px;
+
+    gap: 22px;
+  }
+
+  .fc-experience .fc-hotspot {
+    min-width: 130px;
+    padding: 12px;
+  }
+
+  .fc-experience .fc-hotspot-text strong {
+    font-size: 14px;
+  }
+
+  .fc-experience .fc-hotspot-text small {
+    font-size: 10px;
+  }
+
+  .fc-experience .fc-module-button {
+    font-size: 12px;
+  }
+
+}
+
+
+/* 23 — LAPTOP LAYOUT */
+
+@media (max-width: 1300px) {
+
+  .fc-experience {
+    padding: 20px 2% 25px;
+  }
+
+  .fc-experience .fc-workspace {
+    grid-template-columns:
+      165px
+      minmax(0, 1fr)
+      310px;
+
+    gap: 12px;
+  }
+
+  .fc-experience .fc-sidebar {
+    padding: 16px 8px;
+  }
+
+  .fc-experience .fc-hotspot {
+    min-width: 90px;
+    padding: 7px;
+    gap: 5px;
+  }
+
+  .fc-experience .fc-hotspot-icon {
+    width: 21px;
+    height: 21px;
+  }
+
+  .fc-experience .fc-hotspot-icon svg {
+    width: 12px;
+    height: 12px;
+  }
+
+  .fc-experience .fc-hotspot-text strong {
+    font-size: 10px;
+  }
+
+  .fc-experience .fc-hotspot-arrow {
+    display: none;
+  }
+
+  .fc-experience .fc-distribution-content {
+    grid-template-columns: 1fr;
+  }
+
+  .fc-experience .fc-donut-center strong {
+    font-size: 20px;
+  }
+
+}
+
+
+/* 24 — SMALL LAPTOP / TABLET */
+
+@media (max-width: 1100px) {
+
+  .fc-experience .fc-workspace {
+    grid-template-columns:
+      minmax(0, 1fr)
+      320px;
+  }
+
+  .fc-experience .fc-sidebar {
+    grid-column: 1 / -1;
+  }
+
+  .fc-experience .fc-sidebar nav {
+    display: grid;
+
+    grid-template-columns:
+      repeat(3, minmax(0, 1fr));
+
+    gap: 7px;
+  }
+
+  .fc-experience .fc-module-button {
+    border-color: var(--fc-border);
+    background: var(--fc-glass);
+  }
+
+  .fc-experience .fc-sidebar-divider {
+    margin: 15px 5px;
+  }
+
+  .fc-experience .fc-privacy {
+    display: none;
+  }
+
+  .fc-experience .fc-page-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+}
+
+
+/* 25 — TABLET */
+
+@media (max-width: 850px) {
+
+  .fc-experience .fc-workspace {
+    grid-template-columns: 1fr;
+  }
+
+  .fc-experience .fc-right-panel {
+    display: grid;
+
+    grid-template-columns:
+      minmax(0, 0.8fr)
+      minmax(0, 1.2fr);
+
+    align-items: start;
+  }
+
+  .fc-experience .fc-distribution-content {
+    grid-template-columns:
+      minmax(0, 0.9fr)
+      minmax(0, 1.1fr);
+  }
+
+  .fc-experience .fc-hotspot {
+    min-width: 105px;
+    padding: 9px;
+  }
+
+  .fc-experience .fc-hotspot-text strong {
+    font-size: 12px;
+  }
+
+}
+
+
+/* 26 — MOBILE */
+
+@media (max-width: 600px) {
+
+  .fc-experience {
+    padding: 15px 10px 25px;
+  }
+
+  .fc-experience .fc-topbar {
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .fc-experience .fc-brand-caption {
+    font-size: 7px;
+    letter-spacing: 0.8px;
+  }
+
+  .fc-experience .fc-page-heading {
+    padding: 25px 0;
+  }
+
+  .fc-experience .fc-page-heading h1 {
+    font-size: 32px;
+    letter-spacing: -1px;
+  }
+
+  .fc-experience .fc-page-heading h1 em {
+    display: block;
+  }
+
+  .fc-experience .fc-scope-controls {
+    width: 100%;
+  }
+
+  .fc-experience .fc-scope-controls label {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .fc-experience .fc-sidebar nav {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+  .fc-experience .fc-right-panel {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .fc-experience .fc-panel-heading {
+    padding: 16px 13px;
+  }
+
+  .fc-experience .fc-panel-heading h2 {
+    font-size: 20px;
+  }
+
+  .fc-experience .fc-residence-scene {
+    display: grid;
+
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+
+    gap: 8px;
+
+    aspect-ratio: auto;
+
+    padding: calc(66.67% + 10px) 10px 35px;
+    margin: 0 8px;
+  }
+
+  .fc-experience .fc-residence-image {
+    height: auto;
+    aspect-ratio: 3 / 2;
+  }
+
+  .fc-experience .fc-scene-overlay {
+    height: auto;
+    aspect-ratio: 3 / 2;
+  }
+
+  .fc-experience .fc-hotspot {
+    position: relative;
+
+    top: auto;
+    left: auto;
+
+    min-width: 0;
+    width: 100%;
+
+    transform: none;
+  }
+
+  .fc-experience .fc-hotspot::before,
+  .fc-experience .fc-hotspot::after {
+    display: none;
+  }
+
+  .fc-experience .fc-hotspot:not(:disabled):hover,
+  .fc-experience .fc-hotspot.fc-hotspot-active {
+    transform: none;
+  }
+
+  .fc-experience .fc-hotspot-text strong {
+    font-size: 11px;
+  }
+
+  .fc-experience .fc-distribution-content {
+    grid-template-columns: 1fr;
+  }
+
+  .fc-experience .fc-chat-messages {
+    max-height: 600px;
+  }
+
+  .fc-experience .fc-quick-actions {
+    grid-template-columns: 1fr;
+    padding: 0 13px 15px;
+  }
+
+  .fc-experience .fc-question-library {
+    margin: 0 13px 15px;
+  }
+
+  .fc-experience .fc-question-groups {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+
+/* 27 — ACCESSIBILITY & PERFORMANCE */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .fc-experience *,
+  .fc-experience *::before,
+  .fc-experience *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+
+}
+
+/* Final balanced workspace — scoped to Copilot */
+.fc-experience {max-width: 1600px; padding: 24px clamp(16px,3vw,48px) 36px; --fc-panel:#171b20; --fc-muted:#aeb5bd; --fc-border:#ffffff16; background:#0e1114;}
+.fc-experience .fc-page-heading {padding:28px 0 22px;}
+.fc-experience .fc-page-heading h1 {font-family:inherit;font-weight:650;font-size:clamp(28px,3vw,42px);letter-spacing:-1.3px;}
+.fc-experience .fc-page-heading h1 em {font-style:normal;font-weight:inherit;}
+.fc-experience .fc-page-heading p,.fc-experience .fc-scope-controls label {font-size:13px;}
+.fc-experience .fc-workspace {grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:stretch;}
+.fc-experience .fc-central,.fc-experience .fc-right-panel {min-width:0;min-height:0;display:flex;}
+.fc-experience .fc-residence-panel,.fc-experience .fc-chat-panel,.fc-experience .fc-monthly-panel,.fc-experience .fc-explorer-panel {background:#171b20;border:1px solid #ffffff16;border-radius:14px;box-shadow:none;}
+.fc-experience .fc-monthly-panel {margin-bottom:20px;padding:20px;}
+.fc-experience .fc-monthly-panel h2 {font-family:inherit;font-size:19px;font-weight:600;margin:6px 0 12px;}
+.fc-experience .fc-metric-grid {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;}
+.fc-experience .fc-financial-metric {background:#111518;border:1px solid #ffffff12;border-radius:10px;padding:16px;gap:10px;}
+.fc-experience .fc-financial-metric span {font-size:12px;}
+.fc-experience .fc-financial-metric strong {font-size:clamp(18px,2vw,28px);font-weight:650;}
+.fc-experience .fc-data-note {font-size:12px;line-height:1.6;}
+.fc-experience .fc-panel-heading h2 {font-family:inherit;font-size:21px;font-weight:650;}
+.fc-experience .fc-residence-panel {flex:1;display:flex;flex-direction:column;}
+.fc-experience .fc-residence-scene {margin:0 14px;aspect-ratio:3/2;flex:none;}
+.fc-experience .fc-residence-caption {font-size:12px;margin-top:auto;}
+.fc-experience .fc-hotspot {min-width:0;padding:7px;gap:5px;box-shadow:0 4px 12px #0006;}
+.fc-experience .fc-hotspot-text small {font-size:10px;}
+.fc-experience .fc-hotspot-text strong {font-size:12px;}
+.fc-experience .fc-hotspot-arrow {display:none;}
+.fc-experience .fc-chat-panel {flex:1;min-height:520px;max-height:700px;}
+.fc-experience .fc-chat-header {padding:16px;flex-wrap:wrap;}
+.fc-experience .fc-chat-brand h2 {font-size:16px;}
+.fc-experience .fc-chat-brand small {font-size:11px;}
+.fc-experience .fc-chat-tools {display:flex;align-items:center;gap:8px;}
+.fc-experience .fc-ai-toggle {padding:4px;}
+.fc-experience .fc-ai-toggle strong {font-size:12px;}
+.fc-experience .fc-ai-toggle small {font-size:10px;}
+.fc-experience .fc-chat-messages {flex:1;min-height:0;max-height:none;overflow-y:auto;padding:20px;}
+.fc-experience .fc-chat-welcome {padding:12px 0;text-align:left;}
+.fc-experience .fc-chat-welcome h3 {font-family:inherit;font-size:24px;line-height:1.3;}
+.fc-experience .fc-chat-welcome p {font-size:14px;line-height:1.6;}
+.fc-experience .fc-intelligence-orb {margin:0 0 16px;width:52px;height:52px;box-shadow:none;}
+.fc-experience .fc-starter-questions {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;}
+.fc-experience .fc-starter-questions button,.fc-experience .fc-quick-actions button {font-size:13px;min-height:48px;line-height:1.45;}
+.fc-experience .fc-answer,.fc-experience .fc-user-bubble {font-size:14px;line-height:1.7;overflow-wrap:anywhere;}
+.fc-experience .fc-composer {margin:12px 16px 8px;flex-shrink:0;}
+.fc-experience .fc-composer input {font-size:14px;min-width:0;}
+.fc-experience .fc-chat-disclaimer {font-size:11px;padding:0 16px 14px;}
+.fc-experience .fc-followups {max-height:110px;overflow:auto;flex-shrink:0;}
+.fc-experience .fc-followups button,.fc-experience .fc-evidence summary,.fc-experience .fc-question-library summary {font-size:12px;}
+.fc-experience .fc-explorer-panel {margin:20px 0 0;}
+.fc-experience .fc-quick-actions {grid-template-columns:repeat(3,minmax(0,1fr));}
+.fc-experience .fc-footer {font-size:11px;}
+@media(max-width:1050px){.fc-experience .fc-workspace{grid-template-columns:minmax(0,1fr);}.fc-experience .fc-chat-panel{height:600px;}.fc-experience .fc-metric-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:600px){.fc-experience .fc-page-heading{align-items:stretch;flex-direction:column;}.fc-experience .fc-scope-controls{display:grid;grid-template-columns:1fr 1fr;}.fc-experience .fc-scope-controls label{min-width:0;}.fc-experience .fc-quick-actions,.fc-experience .fc-starter-questions{grid-template-columns:1fr;}.fc-experience .fc-hotspot{padding:4px;}.fc-experience .fc-hotspot-icon{display:none;}.fc-experience .fc-hotspot-text small{font-size:9px;}.fc-experience .fc-hotspot-text strong{font-size:10px;}.fc-experience .fc-hotspot::before,.fc-experience .fc-hotspot::after{display:none;}.fc-experience .fc-financial-metric{padding:10px;}.fc-experience .fc-chat-panel{min-height:500px;}.fc-experience .fc-scene-label,.fc-experience .fc-scene-footer{display:none;}}
+
+/* Final readability and composer refinement */
+.fc-experience .fc-page-heading p {font-size:15px;line-height:1.65;}
+.fc-experience .fc-data-note,.fc-experience .fc-residence-caption {font-size:13px;line-height:1.6;}
+.fc-experience .fc-chat-welcome p {font-size:15px;line-height:1.65;}
+.fc-experience .fc-chat-brand small,.fc-experience .fc-chat-disclaimer {font-size:12px;line-height:1.5;}
+.fc-experience .fc-composer {padding:8px;gap:10px;min-height:60px;background:#101518;border:1px solid #a88d65;border-radius:12px;}
+.fc-experience .fc-composer input {font-size:15px;padding:12px 9px;}
+.fc-experience .fc-composer input::placeholder {color:#aeb5bd;}
+.fc-experience .fc-composer button {width:44px;height:44px;background:#91d2bb;color:#142c25;border-radius:9px;}
+.fc-experience .fc-composer button:disabled {opacity:.55;cursor:not-allowed;}
+.fc-experience .fc-composer button:focus-visible {outline:2px solid #e1c28d;outline-offset:2px;}
+@media(min-width:601px){
+.fc-experience .fc-hotspot-text small {font-size:11px;}
+.fc-experience .fc-hotspot-text strong {font-size:13px;}
+}
+@media(max-width:600px){
+.fc-experience .fc-composer {margin-inline:10px;}
+.fc-experience .fc-composer input {font-size:16px;}
+}
+
+/* Question library — balanced grid and restrained color accents */
+.fc-experience .fc-explorer-panel .fc-quick-actions {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  align-items: stretch;
+}
+.fc-experience .fc-explorer-panel .fc-quick-actions button {
+  --question-accent: #91cbb8;
+  --question-tint: rgba(145,203,184,.09);
+  min-width: 0;
+  min-height: 76px;
+  height: 100%;
+  padding: 15px 16px;
+  border: 1px solid var(--fc-border);
+  border-left: 3px solid var(--question-accent);
+  background: linear-gradient(115deg,var(--question-tint),#191e23 85%);
+  color: #ece9e3;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.fc-experience .fc-explorer-panel .fc-quick-actions button:nth-child(4n+2) {--question-accent:#b5a3d6;--question-tint:rgba(181,163,214,.09);}
+.fc-experience .fc-explorer-panel .fc-quick-actions button:nth-child(4n+3) {--question-accent:#d7b77f;--question-tint:rgba(215,183,127,.09);}
+.fc-experience .fc-explorer-panel .fc-quick-actions button:nth-child(4n+4) {--question-accent:#91b5dc;--question-tint:rgba(145,181,220,.09);}
+.fc-experience .fc-explorer-panel .fc-quick-actions button span {min-width:0;overflow-wrap:anywhere;}
+.fc-experience .fc-explorer-panel .fc-quick-actions button svg {color:var(--question-accent);flex-shrink:0;}
+.fc-experience .fc-explorer-panel .fc-quick-actions button:hover:not(:disabled) {border-color:var(--question-accent);background:linear-gradient(115deg,var(--question-tint),#252b31);transform:translateY(-2px);}
+.fc-experience .fc-explorer-panel .fc-quick-actions button:focus-visible {outline:2px solid var(--question-accent);outline-offset:3px;}
+@media(max-width:1100px){.fc-experience .fc-explorer-panel .fc-quick-actions{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:600px){.fc-experience .fc-explorer-panel .fc-quick-actions{grid-template-columns:minmax(0,1fr);}.fc-experience .fc-explorer-panel .fc-quick-actions button{min-height:60px;}}
+@media(prefers-reduced-motion:reduce){.fc-experience .fc-explorer-panel .fc-quick-actions button:hover:not(:disabled){transform:none;}}
+
+/* Expanded library: aligned editorial directory */
+.fc-experience .fc-question-library > summary {font-size:18px;font-weight:600;line-height:1.5;}
+.fc-experience .fc-question-groups {display:grid;columns:auto;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:stretch;margin-top:20px;}
+.fc-experience .fc-question-groups > .fc-question-group {display:flex;flex-direction:column;min-width:0;min-height:0;margin:0;padding:18px 20px;border:1px solid #453b32;border-radius:10px;background:#211e1b;box-sizing:border-box;--library-accent:#d5b48b;}
+.fc-experience .fc-question-groups > .fc-question-group:nth-child(3n+2) {--library-accent:#d7a087;}
+.fc-experience .fc-question-groups > .fc-question-group:nth-child(3n) {--library-accent:#cdbba1;}
+.fc-experience .fc-question-groups .fc-question-group h3 {color:var(--library-accent);font-size:17px;line-height:1.4;margin:0;}
+.fc-experience .fc-question-groups .fc-question-group p {color:#bdb5ab;font-size:13px;line-height:1.5;margin:6px 0 10px;min-height:40px;}
+.fc-experience .fc-question-groups .fc-question-group button {color:#eee8df;font-size:14px;line-height:1.5;padding:10px 0;min-height:40px;border-bottom:1px solid #ffffff10;text-align:left;gap:12px;}
+.fc-experience .fc-question-groups .fc-question-group button:last-child {border-bottom:0;}
+.fc-experience .fc-question-groups .fc-question-group button svg {color:var(--library-accent);flex-shrink:0;}
+.fc-experience .fc-question-groups .fc-question-group button:hover:not(:disabled) {color:var(--library-accent);background:#ffffff05;}
+.fc-experience .fc-question-groups > .fc-question-group:last-child {grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;--library-accent:#e0bd89;}
+.fc-experience .fc-question-groups > .fc-question-group:last-child h3,.fc-experience .fc-question-groups > .fc-question-group:last-child p {grid-column:1/-1;min-height:0;}
+@media(max-width:1000px){.fc-experience .fc-question-groups{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:600px){.fc-experience .fc-question-groups,.fc-experience .fc-question-groups > .fc-question-group:last-child{grid-template-columns:minmax(0,1fr);}.fc-experience .fc-question-groups .fc-question-group p{min-height:0;}.fc-experience .fc-question-library > summary{font-size:16px;}}
+
+/* Uniform champagne palette for expanded library */
+.fc-experience .fc-question-groups > .fc-question-group:nth-child(n) {
+  --library-accent: #d7b77f;
+  --library-tint: rgba(215,183,127,.09);
+  background: linear-gradient(115deg,var(--library-tint),#191e23 85%);
+  border: 1px solid var(--fc-border);
+  border-left: 3px solid var(--library-accent);
+}
+.fc-experience .fc-question-groups .fc-question-group p {color:#aeb5bd;}
+
+/* Financial knowledge orbit — scoped to expanded library */
+.fc-experience .fc-orbit-layout {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center;margin-top:24px;padding:20px;border:1px solid #ffffff12;border-radius:16px;background:radial-gradient(ellipse at 25% 50%,#292820,#171b20 65%);}
+.fc-experience .fc-orbit-stage {position:relative;width:100%;max-width:500px;aspect-ratio:1;margin:auto;}
+.fc-experience .fc-orbit-ring {position:absolute;inset:14%;border:1px solid #c9aa7860;border-radius:50%;box-shadow:0 0 0 18px #c9aa7808,inset 0 0 0 18px #c9aa7808;pointer-events:none;}
+.fc-experience .fc-orbit-core,.fc-experience .fc-orbit-node {position:absolute;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:7px;border-radius:50%;color:#d7b77f;}
+.fc-experience .fc-orbit-core {left:50%;top:50%;width:29%;aspect-ratio:1;background:radial-gradient(circle at 35% 25%,#655338,#26251f 75%);border:1px solid #d7b77f;box-shadow:0 12px 24px #0006;}
+.fc-experience .fc-orbit-core strong {font-size:16px;color:#f2eee5;}.fc-experience .fc-orbit-core small {font-size:10px;}
+.fc-experience .fc-orbit-node {width:25%;aspect-ratio:1;padding:8px;border:1px solid #8e7956;background:linear-gradient(145deg,#34352f,#191e23 80%);box-shadow:0 6px 0 #101316,0 10px 18px #0005;cursor:pointer;}
+.fc-experience .fc-orbit-node span {font-size:12px;line-height:1.25;color:#eee8df;overflow-wrap:anywhere;}
+.fc-experience .fc-orbit-node.is-active,.fc-experience .fc-orbit-node:hover {border-color:#e6c58b;background:linear-gradient(145deg,#51432c,#252722);}
+.fc-experience .fc-orbit-node:focus-visible,.fc-experience .fc-orbit-questions button:focus-visible {outline:2px solid #e6c58b;outline-offset:4px;}
+.fc-experience .fc-orbit-questions {min-width:0;padding:24px;border-left:1px solid #c9aa7833;}
+.fc-experience .fc-orbit-questions small {font-size:11px;letter-spacing:1.5px;color:#d7b77f;}
+.fc-experience .fc-orbit-questions h3 {font-size:25px;color:#f2eee5;margin:10px 0;}.fc-experience .fc-orbit-questions p {font-size:15px;color:#aeb5bd;margin:0 0 24px;line-height:1.6;}
+.fc-experience .fc-orbit-questions button {display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;text-align:left;padding:16px 12px;margin:8px 0;border:1px solid #c9aa7825;border-radius:8px;background:#202428;color:#eee8df;font-size:14px;line-height:1.5;cursor:pointer;}.fc-experience .fc-orbit-questions button svg {color:#d7b77f;flex-shrink:0;}.fc-experience .fc-orbit-questions button:disabled {opacity:.5;cursor:not-allowed;}.fc-experience .fc-orbit-questions button:hover:not(:disabled){border-color:#d7b77f;}
+@media(max-width:1000px){.fc-experience .fc-orbit-layout{grid-template-columns:minmax(0,1fr);gap:12px;}.fc-experience .fc-orbit-questions{border-left:0;border-top:1px solid #c9aa7833;}}
+@media(max-width:520px){.fc-experience .fc-orbit-layout{padding:8px;}.fc-experience .fc-orbit-stage{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;aspect-ratio:auto;}.fc-experience .fc-orbit-ring{display:none;}.fc-experience .fc-orbit-core,.fc-experience .fc-orbit-node{position:static;transform:none;width:100%;aspect-ratio:auto;border-radius:12px;min-height:74px;}.fc-experience .fc-orbit-core{grid-column:1/-1;padding:12px;}.fc-experience .fc-orbit-questions{padding:12px;}}

@@ -1,0 +1,29 @@
+{
+    "test_observations": 697,
+    "test_users": 147,
+    "primary_model": "Training Median",
+    "test_metrics": {
+        "Training Median": {
+            "MAE": 8071.65,
+            "RMSE": 13026.23,
+            "WAPE_pct": 63.34
+        },
+        "3-Month Median": {
+            "MAE": 9211.02,
+            "RMSE": 13530.13,
+            "WAPE_pct": 72.28
+        },
+        "Absolute Error ML": {
+            "MAE": 8171.63,
+            "RMSE": 13000.93,
+            "WAPE_pct": 64.12
+        }
+    },
+    "limitations": [
+        "Forecasts recorded expenses, not necessarily total spending.",
+        "Original transaction history may be incomplete.",
+        "Evaluation uses existing users across future calendar periods.",
+        "Forecasting errors remain substantial.",
+        "Experimental ML did not outperform the primary baseline on test MAE."
+    ]
+}
