@@ -1,6 +1,7 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071820,100:087F70&height=210&section=header&text=FinSight%20AI&fontSize=65&fontColor=ffffff&animation=fadeIn&desc=Personal%20Financial%20Intelligence%20Platform&descSize=17&descAlignY=75" alt="FinSight AI" width="100%" />
+<img src="screenshots/finsight-banner.png" alt="FinSight AI - Personal Financial Intelligence Platform" width="100%" />
 
 ### Beyond tracking. Toward financial intelligence.
 
@@ -250,6 +251,6 @@ FinSight-AI/
 
 **FinSight AI — Turning financial data into understanding.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071820,100:087F70&height=100&section=footer" alt="" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101010,100:9C783E&height=100&section=footer" alt="" width="100%" />
 
 </div>
